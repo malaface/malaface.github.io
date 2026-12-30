@@ -3,16 +3,39 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../config/site';
 ---
 
-<BaseLayout title="Contacto" description="Canal público de contacto de Luis Miguel Malacara Jiménez.">
-  <header class="page-intro page-intro--compact">
-    <p class="eyebrow">Contacto</p>
-    <h1>Conversemos en GitHub</h1>
-    <p>
-      Por ahora, el único canal público configurado es
-      <a href={siteConfig.github} rel="me">mi perfil de GitHub</a>.
-    </p>
-    <p class="page-intro__note">
-      Agregaré otros canales únicamente cuando estén configurados y listos para uso público.
-    </p>
-  </header>
+<BaseLayout
+  title="Contacto"
+  description="Cómo contactar a Luis Miguel Malacara Jiménez según lo que necesitas: aire acondicionado y refrigeración, automatización y páginas web, o código."
+>
+  <article class="editorial-page">
+    <header class="page-intro page-intro--compact">
+      <p class="eyebrow">Contacto</p>
+      <h1>¿Qué necesitas resolver?</h1>
+      <p>Elige el tema y llegarás al formulario donde puedo atenderte mejor.</p>
+    </header>
+
+    <section class="editorial-section">
+      <h2>Aire acondicionado y refrigeración</h2>
+      <p>Instalación, mantenimiento, reparación o cámaras frías en la zona de Guadalajara, a través de Akiref.</p>
+      <ul>
+        <li><a href="https://akiref.com/cotizador">Cotizar una instalación</a></li>
+        <li><a href="https://akiref.com/contacto">Pedir una revisión o hacer una pregunta</a></li>
+      </ul>
+    </section>
+
+    <section class="editorial-section">
+      <h2>Automatización, IA y páginas web</h2>
+      <p>Seguimiento de clientes, tareas repetitivas o un sitio nuevo, a través de Akiautomatiza.</p>
+      <ul>
+        <li><a href="https://akiautomatiza.malacaran8n.uk/salud#contacto">Tengo un consultorio</a></li>
+        <li><a href="https://akiautomatiza.malacaran8n.uk/pymes#contacto">Tengo una PyME o empresa familiar</a></li>
+        <li><a href="https://akiautomatiza.malacaran8n.uk/oficios#contacto">Tengo un oficio o doy servicio técnico</a></li>
+      </ul>
+    </section>
+
+    <section class="editorial-section">
+      <h2>Código y colaboración</h2>
+      <p>Para temas técnicos, escríbeme desde <a href={siteConfig.github} rel="me">mi perfil de GitHub</a>.</p>
+    </section>
+  </article>
 </BaseLayout>

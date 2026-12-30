@@ -141,23 +141,53 @@ describe('static site routes', () => {
     expect(html).not.toContain('>Ir a Conocimiento');
   });
 
-  it('shows Nexus HVAC on Inicio and every approved page on Proyectos', async () => {
+  it('shows Akiref on Inicio and every approved page on Proyectos', async () => {
     const homeHtml = await readFile(builtPage('index.html'), 'utf8');
     const projectsHtml = await readFile(builtPage('live-projects/index.html'), 'utf8');
 
-    expect(homeHtml).toContain('Nexus HVAC');
-    expect(homeHtml).toContain('https://nexus-hvac.malacaran8n.uk/');
-    expect(homeHtml).not.toContain('https://t-ethos.malacaran8n.uk/');
-    expect(projectsHtml).toContain('Nexus HVAC');
-    expect(projectsHtml).toContain('https://nexus-hvac.malacaran8n.uk/');
-    expect(projectsHtml).toContain('T-Ethos');
-    expect(projectsHtml).toContain('https://t-ethos.malacaran8n.uk/');
-    expect(projectsHtml).toContain('Fractura Superada');
-    expect(projectsHtml).toContain('https://fractura-superada.malacaran8n.uk/');
-    expect(homeHtml).not.toContain('https://fractura-superada.malacaran8n.uk/');
+    expect(homeHtml).toContain('href="https://akiref.com/"');
+    for (const [name, url] of [
+      ['Akiref', 'https://akiref.com/'],
+      ['Akiautomatiza', 'https://akiautomatiza.malacaran8n.uk/'],
+      ['Fractura Superada', 'https://fractura-superada.malacaran8n.uk/'],
+      ['Granmex', 'https://www.youtube.com/channel/UCHRmxWLzAXUTZJshVFdxmXQ']
+    ]) {
+      expect(projectsHtml).toContain(name);
+      expect(projectsHtml).toContain(`href="${url}"`);
+      if (name !== 'Akiref') expect(homeHtml).not.toContain(url);
+    }
     expect(homeHtml).toContain('Publicaciones recientes');
     expect(homeHtml).not.toContain(siteConfig.github);
     expect(projectsHtml).not.toContain(siteConfig.github);
+  });
+
+  it('never links the retired project domains', async () => {
+    for (const fileUrl of await builtHtmlFiles()) {
+      const html = await readFile(fileUrl, 'utf8');
+
+      expect(html, fileUrl.pathname).not.toMatch(/(?:nexus-hvac|t-ethos)\.malacaran8n\.uk/);
+    }
+  });
+
+  it('routes each need on Contacto to a working form', async () => {
+    const html = await readFile(builtPage('contacto/index.html'), 'utf8');
+
+    for (const url of [
+      'https://akiref.com/cotizador',
+      'https://akiref.com/contacto',
+      'https://akiautomatiza.malacaran8n.uk/salud#contacto',
+      'https://akiautomatiza.malacaran8n.uk/pymes#contacto',
+      'https://akiautomatiza.malacaran8n.uk/oficios#contacto'
+    ]) {
+      expect(html).toContain(`href="${url}"`);
+    }
+  });
+
+  it('shares a raster social image that social networks can display', async () => {
+    const html = await readFile(builtPage('index.html'), 'utf8');
+
+    expect(html).toContain('property="og:image" content="https://malaface.github.io/og-default.png"');
+    await expect(access(builtPage('og-default.png'))).resolves.toBeUndefined();
   });
 
   it('presents the professional profile on Sobre mí', async () => {

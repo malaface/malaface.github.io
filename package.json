@@ -10,6 +10,7 @@
     "test:e2e": "playwright test",
     "lighthouse": "lhci autorun",
     "check:links": "node scripts/check-built-links.mjs",
+    "check:projects": "node scripts/check-project-urls.mjs",
     "validate:public": "node scripts/validate-public-content.mjs",
     "validate:built": "node scripts/validate-public-content.mjs --built dist",
     "build": "pnpm validate:public && astro check && astro build && pnpm validate:built && pagefind --site dist",

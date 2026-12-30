@@ -800,6 +800,10 @@ p {
   color: var(--color-text);
 }
 
+.editorial-section + .editorial-section {
+  margin-top: var(--space-6);
+}
+
 .editorial-section li + li,
 .prose li + li {
   margin-top: 0.5rem;

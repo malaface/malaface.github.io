@@ -39,28 +39,28 @@ describe('manual Live Projects catalog', () => {
     expectTypeOf<ProjectRecord>().toEqualTypeOf<ManualPageRecord>();
   });
 
-  it('contains exactly the three manually approved public pages', async () => {
+  it('contains exactly the four manually approved public pages', async () => {
     const projects = parseProjectRecords(JSON.parse(await readFile(dataFile('live-projects.json'), 'utf8')));
 
     expect(projects).toEqual([
       {
-        id: 'nexus-hvac',
-        name: 'Nexus HVAC',
-        description: 'Servicios de instalación, reparación y mantenimiento de sistemas de aire acondicionado y refrigeración para hogares y negocios en Guadalajara.',
-        technologies: ['Next.js'],
-        productionUrl: 'https://nexus-hvac.malacaran8n.uk/',
+        id: 'akiref',
+        name: 'Akiref',
+        description: 'Instalación, reparación y mantenimiento de aire acondicionado y refrigeración en Guadalajara y Zapopan, con precios publicados con IVA incluido y un cotizador que muestra desde cuánto cuesta la instalación antes de pedir datos.',
+        technologies: ['Next.js', 'TypeScript', 'PostgreSQL'],
+        productionUrl: 'https://akiref.com/',
         status: 'production',
-        updatedAt: '2026-08-05T00:00:00.000Z',
+        updatedAt: '2026-12-30T00:00:00.000Z',
         featured: true
       },
       {
-        id: 't-ethos',
-        name: 'T-Ethos',
-        description: 'Automatizaciones, asistentes de IA, páginas web y consultoría para profesionales de la salud con consultorio propio, PyMEs de servicios y empresas familiares.',
-        technologies: ['Next.js'],
-        productionUrl: 'https://t-ethos.malacaran8n.uk/',
+        id: 'akiautomatiza',
+        name: 'Akiautomatiza',
+        description: 'Automatizaciones, asistentes de IA, páginas web y guías prácticas para consultorios, PyMEs, empresas familiares y oficios que quieren dar mejor seguimiento a sus clientes y repetir menos tareas.',
+        technologies: ['Next.js', 'MDX', 'PostgreSQL'],
+        productionUrl: 'https://akiautomatiza.malacaran8n.uk/',
         status: 'production',
-        updatedAt: '2026-08-05T00:00:00.000Z',
+        updatedAt: '2026-12-30T00:00:00.000Z',
         featured: false
       },
       {
@@ -70,11 +70,21 @@ describe('manual Live Projects catalog', () => {
         technologies: ['Next.js', 'MDX'],
         productionUrl: 'https://fractura-superada.malacaran8n.uk/',
         status: 'production',
-        updatedAt: '2026-09-28T00:00:00.000Z',
+        updatedAt: '2026-12-30T00:00:00.000Z',
+        featured: false
+      },
+      {
+        id: 'granmex',
+        name: 'Granmex',
+        description: 'Canal de YouTube con documentales y videos cortos sobre las personas, los oficios y las marcas que transformaron la vida cotidiana en México, preparados a partir de investigación documental.',
+        technologies: ['Python', 'FFmpeg'],
+        productionUrl: 'https://www.youtube.com/channel/UCHRmxWLzAXUTZJshVFdxmXQ',
+        status: 'production',
+        updatedAt: '2026-12-30T00:00:00.000Z',
         featured: false
       }
     ]);
-    expect(getHomeProject(projects)?.id).toBe('nexus-hvac');
+    expect(getHomeProject(projects)?.id).toBe('akiref');
   });
 
   it('sorts manually approved pages by featured state and update date', () => {
