@@ -2,6 +2,7 @@
 title: "ChatGPT, Claude o Gemini: cómo elegir modelo y forma de pago"
 description: "Una comparación práctica de productos, familias de modelos, fortalezas, límites y pago mensual frente a consumo por API."
 publishedAt: 2026-08-11
+updatedAt: 2026-12-30
 section: knowledge
 category: ai-coding
 tags: [ai-coding, modelos-de-ia, toma-de-decisiones]
@@ -9,7 +10,7 @@ featured: true
 draft: false
 ---
 
-Revisado el 11 de agosto de 2026
+Revisado el 30 de diciembre de 2026
 
 Elegir entre ChatGPT, Claude y Gemini no consiste en encontrar un ganador universal. La decisión cambia según la tarea, la forma de acceso, el volumen y el control que necesita el proceso. También conviene distinguir una suscripción para conversar con un producto de una cuenta de API para integrar un modelo en otra aplicación.
 
@@ -22,29 +23,29 @@ En esta comparación hay cuatro conceptos diferentes:
 - **Familia de modelos:** GPT, Claude y Gemini agrupan modelos con distintos niveles de capacidad, velocidad y costo. El nombre del producto no garantiza que todos los modelos de su API estén incluidos en cada plan de chat.
 - **API:** es el acceso programático que permite a una aplicación enviar solicitudes, elegir un modelo, medir uso y procesar respuestas dentro de una integración.
 
-Esta separación evita dos errores frecuentes: contratar una suscripción de chat esperando que incluya consumo de API, o elegir un modelo por su nombre sin comprobar que esté disponible en la superficie y el plan que se usarán.
+Esta separación evita dos errores frecuentes: contratar una suscripción de chat esperando que cubra cualquier uso de la API, o elegir un modelo por su nombre sin comprobar que esté disponible en la superficie y el plan que se usarán.
 
 ## ChatGPT y los modelos de OpenAI
 
-OpenAI es la empresa, ChatGPT es el producto de conversación y GPT es la familia de modelos. El [catálogo oficial de modelos de la API](https://developers.openai.com/api/docs/models) presenta GPT-5.6 en tres niveles principales: Sol para trabajo profesional complejo, razonamiento y programación; Terra para equilibrar capacidad y costo; y Luna para cargas de gran volumen sensibles al costo. La documentación indica que estos modelos recientes aceptan texto e imágenes, producen texto y cuentan con capacidades multilingües y de visión mediante la Responses API y los SDK de OpenAI.
+OpenAI es la empresa, ChatGPT es el producto de conversación y GPT es la familia de modelos. El [catálogo oficial de modelos de la API](https://developers.openai.com/api/docs/models) presenta cuatro opciones principales: GPT-6.3 Astra para los proyectos más difíciles; GPT-6.2 Sol para el trabajo cotidiano, con equilibrio entre capacidad y costo; GPT-6.1 Terra como opción rápida y eficiente para razonamiento visual, uso de la computadora y redacción; y GPT-6 Luna para tareas acotadas de gran volumen. La documentación indica que sus modelos más recientes aceptan texto e imágenes, producen texto y cuentan con capacidades multilingües y de visión.
 
-Esas descripciones corresponden a la API y no deben leerse como una lista de lo incluido en cualquier suscripción de ChatGPT. OpenAI documenta por separado suscripciones web y espacios de trabajo, y aclara en su [guía de facturación](https://help.openai.com/en/articles/9039756-managing-billing-settings-on-chatgpt-web-and-platform) que ChatGPT y la plataforma API tienen sistemas de cobro independientes. Por eso, primero se elige si el trabajo será interactivo en ChatGPT o programático mediante la API; después se confirma el modelo disponible en esa superficie.
+Esas descripciones corresponden a la API y no deben leerse como una lista de lo incluido en cualquier suscripción de ChatGPT. OpenAI documenta por separado suscripciones web y espacios de trabajo, y aclara en su [guía de facturación](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) que ChatGPT y la plataforma API tienen sistemas de cobro independientes. Por eso, primero se elige si el trabajo será interactivo en ChatGPT o programático mediante la API; después se confirma el modelo disponible en esa superficie.
 
 ## Claude y los modelos de Anthropic
 
-Anthropic es la empresa, Claude es su producto de chat y también el nombre de su familia de modelos. La [documentación de modelos de Claude](https://platform.claude.com/docs/en/about-claude/models/overview) organiza la oferta general en Fable 5, Opus 5, Sonnet 5 y Haiku 4.5. Anthropic posiciona Fable para la mayor capacidad disponible y agentes de larga duración; Opus para programación con agentes y trabajo empresarial complejos; Sonnet como combinación de velocidad y capacidad; y Haiku como la opción más rápida. Los modelos actuales documentados admiten entrada de texto e imagen, salida de texto, capacidades multilingües y visión.
+Anthropic es la empresa, Claude es su producto de chat y también el nombre de su familia de modelos. La [documentación de modelos de Claude](https://platform.claude.com/docs/en/about-claude/models/overview) presenta como más recientes Fable 5.2, Opus 5.6, Sonnet 5.6 y Haiku 5.5. Anthropic orienta Fable al razonamiento exigente y a los agentes de larga duración; Opus, a programación con agentes y trabajo de conocimiento prolongados; Sonnet, a combinar velocidad y capacidad; y Haiku, a tareas de gran volumen que necesitan respuesta rápida, como clasificar o extraer datos. Para quien no sabe cuál elegir, la página sugiere empezar con Opus 5.6.
 
-La disponibilidad también depende de la superficie. La página de modelos describe el acceso de desarrolladores mediante Claude API y plataformas de nube compatibles, mientras que Claude.ai atiende el uso interactivo. El [centro de ayuda de Anthropic](https://support.claude.com/es/articles/9876003-tengo-una-suscripcion-pagada-de-claude-planes-pro-max-team-o-enterprise-por-que-tengo-que-pagar-por-separado-para-usar-la-claude-api-y-console) establece que los planes pagos de Claude y Claude Console son productos separados: una suscripción de chat no incluye por sí misma acceso ni consumo de API.
+La disponibilidad también depende de la superficie. La página de modelos describe el acceso para desarrolladores, mientras que la aplicación de Claude atiende el uso interactivo. El [centro de ayuda de Anthropic](https://support.claude.com/es/articles/9876003) explica que la API se factura por separado de los planes de pago. Hay una excepción parcial: los planes Max, Ultra y Team incluyen [créditos mensuales para la API](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans), con condiciones y topes propios. El plan Pro no los incluye.
 
 ## Gemini y los modelos de Google
 
-Google es la empresa, Gemini Apps es el producto interactivo y Gemini es la familia de modelos. La [ayuda de Gemini Apps](https://support.google.com/gemini/answer/16275805) explica sus niveles funcionales: Flash-Lite prioriza eficiencia y velocidad para trabajo cotidiano, Flash equilibra velocidad y razonamiento, y Pro dedica más capacidad a problemas complejos y puede tardar más en responder. La misma página advierte que los límites, nombres, versiones y disponibilidad pueden cambiar entre planes.
+Google es la empresa, Gemini Apps es el producto interactivo y Gemini es la familia de modelos. La [ayuda de Gemini Apps](https://support.google.com/gemini/answer/16275805) explica que los límites dependen del cómputo que consume cada solicitud, se renuevan cada cinco horas hasta alcanzar un tope semanal y aumentan según el plan. También advierte que pueden cambiar sin previo aviso.
 
-En la API, el [catálogo de modelos de Gemini](https://ai.google.dev/gemini-api/docs/models) distingue además el estado de cada versión. Al momento de esta revisión muestra como estables Gemini 3.6 Flash, 3.5 Flash, 3.5 Flash-Lite y 3.1 Flash-Lite, mientras que 3.1 Pro aparece en vista previa. También conserva modelos Gemini 2.5 y ofrece modelos especializados para medios y tiempo real. Una versión en vista previa puede servir para evaluar una capacidad nueva, pero su estado y sus límites deben revisarse antes de incorporarla a un proceso estable.
+En la API, el [catálogo de modelos de Gemini](https://aistudio.google.com/docs/models) incluye la generación Gemini 4. [Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) se orienta al razonamiento y a problemas complejos; [Neon](https://aistudio.google.com/docs/models/gemini-4-neon), a trabajo avanzado con respuestas rápidas; [Helium](https://aistudio.google.com/docs/models/gemini-helium), a cargas de gran volumen; e [Hydrogen](https://aistudio.google.com/docs/models/gemini-4-hydrogen), a programación y flujos cotidianos. Las fichas de los cuatro indican una versión estable. El catálogo conserva modelos anteriores y otros en vista previa, y Google redirige algunos nombres retirados hacia modelos más nuevos. Por eso conviene comprobar el estado exacto antes de incorporar uno a un proceso.
 
 ## Fortalezas y límites según la tarea
 
-Los nombres Sol, Fable, Opus o Pro señalan niveles que cada proveedor define dentro de su propia oferta; no forman una escala común entre empresas. Del mismo modo, Terra, Sonnet o Flash representan decisiones de equilibrio en sus respectivos catálogos, y Luna, Haiku o Flash-Lite priorizan eficiencia de maneras que no son idénticas.
+Los nombres Astra, Fable, Opus o Carbon señalan niveles que cada proveedor define dentro de su propia oferta; no forman una escala común entre empresas. Del mismo modo, Sol, Sonnet o Hydrogen responden a decisiones de equilibrio en sus respectivos catálogos, y Luna, Haiku o Helium se orientan a grandes volúmenes de maneras que no son idénticas.
 
 Una evaluación práctica puede ordenar las opciones así:
 
@@ -60,13 +61,13 @@ Ninguna familia elimina la necesidad de revisar respuestas, comprobar fuentes o 
 
 Una cuenta mensual encaja mejor cuando una persona trabaja directamente en el producto de chat, necesita conversar, redactar, analizar documentos permitidos o iterar de forma manual. Facilita presupuestar el acceso por cuenta, aunque los planes conservan límites de uso y la disponibilidad de modelos o funciones puede cambiar.
 
-La API encaja mejor cuando el modelo forma parte de una integración, una automatización repetible o un proceso que necesita volumen medible y control programático. Permite seleccionar el modelo por solicitud, registrar consumo, aplicar validaciones y decidir cuándo una respuesta continúa o pasa a revisión. El costo suele depender de unidades de consumo: los catálogos oficiales revisados de OpenAI y Anthropic expresan entrada y salida en tokens, y la [tarificación de Gemini Developer API](https://ai.google.dev/gemini-api/docs/pricing) añade unidades específicas para ciertas modalidades y herramientas.
+La API encaja mejor cuando el modelo forma parte de una integración, una automatización repetible o un proceso que necesita volumen medible y control programático. Permite seleccionar el modelo por solicitud, registrar consumo, aplicar validaciones y decidir cuándo una respuesta continúa o pasa a revisión. El costo suele depender de unidades de consumo: los catálogos oficiales revisados de OpenAI y Anthropic expresan entrada y salida en tokens, y la [tarificación de Gemini Developer API](https://aistudio.google.com/docs/pricing) añade unidades específicas para ciertas modalidades y herramientas.
 
 La separación de cobro debe confirmarse antes de contratar:
 
-- [OpenAI indica](https://help.openai.com/en/articles/8156019-how-can-i-move-my-chatgpt-subscription-to-the-api) que ChatGPT y la API se administran y facturan por separado, y que la API cobra según los tokens utilizados.
-- Anthropic [separa la suscripción de Claude del acceso a Console y la API](https://support.claude.com/es/articles/9876003-tengo-una-suscripcion-pagada-de-claude-planes-pro-max-team-o-enterprise-por-que-tengo-que-pagar-por-separado-para-usar-la-claude-api-y-console); para el uso autoservicio, [describe créditos prepagados](https://support.claude.com/en/articles/8977456-how-do-i-pay-for-my-claude-api-usage) que se descuentan conforme al consumo de Claude API y Workbench.
-- [Google indica](https://ai.google.dev/gemini-api/docs/google-ai-plans) que los beneficios de planes Google AI dentro de AI Studio y los niveles de uso directo de Gemini API son distintos; las claves de API y aplicaciones externas se facturan y administran por separado.
+- [OpenAI indica](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) que ChatGPT y la API tienen sistemas de cobro separados, y que los créditos de uno no son los del otro.
+- Anthropic [factura la API aparte de los planes de Claude](https://support.claude.com/es/articles/9876003), aunque Max, Ultra y Team reciben un crédito mensual limitado para usarla.
+- [Google indica](https://aistudio.google.com/docs/google-ai-plans) que los planes AI Pro y Ultra amplían el uso de AI Studio e incluyen créditos mensuales para la API. Los niveles de uso de la API se administran aparte y requieren una clave de pago.
 
 No conviene decidir por una cifra aislada. Estima entradas, salidas, herramientas, reintentos, picos de uso y revisiones; después consulta las páginas vigentes del proveedor, porque modelos, límites y tarifas cambian.
 
