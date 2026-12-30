@@ -809,6 +809,24 @@ p {
   margin-top: 0.5rem;
 }
 
+.prose table {
+  width: 100%;
+  margin: var(--space-4) 0;
+  border-collapse: collapse;
+}
+
+.prose th,
+.prose td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.65rem 0.75rem 0.65rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  color: var(--color-text);
+}
+
 .page-updated {
   margin-top: var(--space-6);
   color: var(--color-subtle);
