@@ -11,7 +11,8 @@ interface Props {
   article?: boolean;
 }
 
-const { title, description, image = '/og-default.svg', article = false } = Astro.props;
+const defaultSocialImage = '/og-default.png';
+const { title, description, image = defaultSocialImage, article = false } = Astro.props;
 const pageTitle = title ? `${title} · ${siteConfig.name}` : siteConfig.name;
 const canonicalUrl = new URL(Astro.url.pathname, siteConfig.url);
 const socialImageUrl = new URL(image, siteConfig.url);
@@ -70,6 +71,13 @@ const structuredDataJson = JSON.stringify(structuredData).replaceAll('<', '\\u00
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={socialImageUrl} />
+    {image === defaultSocialImage && (
+      <>
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="LM / SYSTEMS. Resultados claros. Tecnología con propósito." />
+      </>
+    )}
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" is:inline set:html={structuredDataJson}></script>
     <script is:inline>

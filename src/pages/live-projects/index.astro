@@ -9,24 +9,23 @@ const projects = getVisibleProjects(parseProjectRecords(projectData));
 
 <BaseLayout
   title="Proyectos"
-  description="Páginas públicas de proyectos añadidas únicamente después de recibir aprobación y una URL confirmada."
+  description="Proyectos propios de Luis Miguel Malacara Jiménez que puedes visitar: refrigeración, automatización, salud y documentales."
 >
   <header class="page-intro">
-    <p class="eyebrow">Catálogo manual</p>
-    <h1>Páginas públicas aprobadas</h1>
+    <p class="eyebrow">Proyectos</p>
+    <h1>Trabajo que puedes visitar</h1>
     <p>
-      Este espacio muestra solo páginas que el propietario haya aprobado manualmente y cuya URL pública haya
-      proporcionado de forma explícita.
+      Son proyectos propios y están en línea. En ellos pruebo las ideas y herramientas que comparto en este sitio.
     </p>
   </header>
 
   <section class="content-section" aria-labelledby="selected-projects-title">
     <div class="section-heading section-heading--wide">
       <div>
-        <p class="eyebrow">Trabajo público seleccionado</p>
+        <p class="eyebrow">En línea</p>
         <h2 id="selected-projects-title">Proyectos disponibles</h2>
       </div>
-      <p>No se descubren ni agregan proyectos automáticamente.</p>
+      <p>Reviso cada enlace antes de publicarlo.</p>
     </div>
     {projects.length > 0 ? (
       <div class="project-grid">
@@ -34,8 +33,7 @@ const projects = getVisibleProjects(parseProjectRecords(projectData));
       </div>
     ) : (
       <div class="empty-state">
-        <p>Aún no hay páginas de proyectos aprobadas para mostrar.</p>
-        <p>Cuando el propietario proporcione una URL pública aprobada, aparecerá aquí.</p>
+        <p>Aún no hay proyectos para mostrar.</p>
       </div>
     )}
   </section>
