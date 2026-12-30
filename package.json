@@ -24,8 +24,8 @@
     "zod": "latest"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@lhci/cli": "^0.15.1",
+    "@astrojs/check": "^0.9.12",
+    "@lhci/cli": "^0.18.0",
     "@playwright/test": "latest",
     "@types/node": "latest",
     "@vitest/coverage-v8": "latest",

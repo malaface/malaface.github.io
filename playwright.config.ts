@@ -7,7 +7,7 @@ export default defineConfig({
     trace: 'on-first-retry'
   },
   webServer: {
-    command: 'pnpm preview --host 127.0.0.1',
+    command: 'pnpm preview --host 127.0.0.1 --ignore-lock',
     url: 'http://127.0.0.1:4321',
     reuseExistingServer: false
   },
